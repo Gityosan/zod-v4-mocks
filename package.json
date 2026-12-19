@@ -86,7 +86,7 @@
     "oxlint-tsgolint": "^7.0.2006",
     "publint": "0.3.21",
     "tsdown": "0.22.0",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "unrun": "0.3.0",
     "vitest": "4.0.18",
     "zod": "4.6.7"

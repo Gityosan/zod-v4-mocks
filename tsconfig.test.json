@@ -1,0 +1,12 @@
+{
+  // Type-level tests (test/**/*.test-d.ts) are checked with this config.
+  // The base tsconfig sets rootDir to ./src for the build, which makes tsc stop
+  // with TS6059 before it checks any test file — and vitest then reported
+  // "no errors" even for broken assertions. Widen rootDir for checking only.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "."
+  },
+  "include": ["src", "test/**/*.test-d.ts"]
+}

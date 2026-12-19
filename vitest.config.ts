@@ -8,6 +8,7 @@ export default defineConfig({
     // (vitest --typecheck). They are not part of the default runtime run.
     typecheck: {
       include: ['test/**/*.test-d.ts'],
+      tsconfig: './tsconfig.test.json',
     },
   },
 });
